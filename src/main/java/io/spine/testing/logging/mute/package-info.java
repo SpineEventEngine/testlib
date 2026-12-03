@@ -50,7 +50,8 @@
  * multiple tests in a row.
  *
  * <p>Most {@code Logger} implementations are static system-wide tools and in fact have static
- * system-wide state. For example, the <a href="https://docs.oracle.com/javase/8/docs/api/java/util/logging/Logger.html">
+ * system-wide state. For example, the
+ * <a href="https://cr.openjdk.org/~iris/se/17/latestSpec/api/java.logging/java/util/logging/Logger.html">
  * standard JDK Logger</a> which we use in tests relies on its {@code RootLogger} to handle
  * the console output and system {@code out/err} streams.
  * The {@code RootLogger} instance will be the same for multiple class loggers and is initialized
