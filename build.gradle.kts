@@ -34,9 +34,10 @@ buildscript {
     configurations {
         all {
             resolutionStrategy {
-                // The transitive dependencies of ToolBase bring different versions of
-                // `kotlin-bom` and `spine-annotations`. Remove an artifact from this list
-                // when the build passes without it.
+                // In the `2.0.0-M1` wave, ToolBase's `protobuf-setup-plugins` brings
+                // pre-wave snapshots of Logging, Reflect, and Base, which request older
+                // `kotlin-bom` and `spine-annotations` versions. Remove an artifact from
+                // this list when the build passes without it.
                 force(
                     io.spine.dependency.lib.Kotlin.bom,
                     io.spine.dependency.local.Base.annotationsForBuildScript,
