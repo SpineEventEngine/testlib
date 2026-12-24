@@ -1,6 +1,6 @@
 
 
-# Dependencies of `io.spine.tools:base-testlib:2.0.0-M1`
+# Dependencies of `io.spine.tools:base-testlib:2.0.0-M2-SNAPSHOT.001`
 
 ## Runtime
 1.  **Group** : com.google.auto.value. **Name** : auto-value-annotations. **Version** : 1.11.1.
@@ -956,6 +956,6 @@
 
 The dependencies distributed under several licenses, are used according their commercial-use-friendly license.
 
-This report was generated on **Fri Dec 18 21:38:56 WET 2026** using 
+This report was generated on **Thu Dec 24 17:18:13 WET 2026** using 
 [Gradle-License-Report plugin](https://github.com/jk1/Gradle-License-Report) by Evgeny Naumenko, licensed under 
 [Apache 2.0 License](https://github.com/jk1/Gradle-License-Report/blob/master/LICENSE).
