@@ -79,7 +79,9 @@ repositories.standardToSpineSdk()
 dependencies {
     compileOnly(CheckerFramework.annotations)
 
-    implementation(platform(JUnit.bom))
+    // The BOM must be in the `api` scope because `JUnit.Jupiter.api` exposed below
+    // has no version. Otherwise, consumers without the BOM cannot resolve it.
+    api(platform(JUnit.bom))
 
     /*
         Expose tools we use as transitive dependencies to simplify dependency
